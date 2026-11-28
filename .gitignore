@@ -1,0 +1,5 @@
+.venv/
+dados_brutos/
+*.duckdb
+*.duckdb.wal
+__pycache__/

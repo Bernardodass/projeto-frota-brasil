@@ -1,0 +1,9 @@
+origem,verificacao,veiculos
+ano_fab,UF não identificada / sem informação,2755382
+ano_fab,ano de fabricação sem informação,565132
+ano_fab,ano-modelo depois de 2027 (ex.: 2995),5
+combustivel,UF não identificada / sem informação,2755382
+conferencia,total do arquivo UF x tipo (só veículos com placa),133826988
+conferencia,total do arquivo município x tipo,133826988
+conferencia,total do arquivo ano de fabricação,136419999
+conferencia,total do arquivo combustível,136419999
